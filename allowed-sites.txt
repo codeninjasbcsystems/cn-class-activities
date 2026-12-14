@@ -17,6 +17,8 @@ ninjaloginb2c.b2clogin.com              # Ninja Hub sign in page
 
 # Typing
 edclub.com                              # every centre's EdClub, for example codeninjasvancouvereast.edclub.com
+edclub.dev                              # EdClub lesson activities (videos and games)
+edclub.app                              # EdClub lesson activities (videos and games)
 typingclub.com
 monkeytype.com
 
