@@ -1,8 +1,5 @@
-# Student PC allowed sites
+# Moved: student PC allowed sites
 
-This branch holds only `allowed-sites.txt`, the list of websites the CREATE account can open on Code Ninjas BC student PCs.
+The allowed sites list now lives in its own repository: https://github.com/codeninjasbcsystems/student-pc-sites
 
-Every student PC downloads it about every 15 minutes from
-https://raw.githubusercontent.com/codeninjasbcsystems/cn-class-activities/student-pc-sites/allowed-sites.txt
-
-To change the sites at every centre, edit `allowed-sites.txt` on this branch and commit. Rules for each line are at the top of the file.
+Do not edit the copy on this branch. It stays here only so PCs that have not yet run CREATE Lockdown Kit version 2026.12.15 keep a working list. Once every PC has run that version, this branch can be deleted.
